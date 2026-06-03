@@ -9,4 +9,3 @@ def start_mqtt_bridge(sender, **kwargs):  # pragma: no cover
     module = import_module("apps.devices.mqtt_worker")
     module.start_bridge_if_enabled()
 
-

@@ -6,6 +6,7 @@ from datetime import timedelta
 from .models import Gateway, Device, Telemetry
 
 
+
 @staff_member_required
 def iot_dashboard(request):
     """Custom IoT dashboard with statistics and charts"""
@@ -30,7 +31,8 @@ def iot_dashboard(request):
     # Recent activity  
     recent_devices = Device.objects.order_by('-id')[:5]
     recent_telemetry_data = Telemetry.objects.select_related('device', 'device__gateway').order_by('-timestamp')[:10]
-    
+
+
     # Gateway with device counts
     gateways_with_counts = Gateway.objects.annotate(
         devices_count=Count('devices')

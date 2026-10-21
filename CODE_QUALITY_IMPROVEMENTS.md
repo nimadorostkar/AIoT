@@ -2,6 +2,7 @@
 
 This document outlines the comprehensive code quality improvements made to the AIoT Smart System codebase to enhance maintainability, reliability, and developer experience.
 
+
 ## Overview
 
 The AIoT Smart System has undergone significant refactoring and enhancement to improve code quality, documentation, error handling, and overall architecture. This document details all the improvements made across both backend and frontend components.
